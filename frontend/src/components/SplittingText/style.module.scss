@@ -1,0 +1,27 @@
+.introduction {
+  position: relative;
+  display: inline-block;
+  color: var(--color-text-chrome); /* màu chữ chính */
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  font-family: "Audiowide", sans-serif;
+  background: linear-gradient(45deg, #fff, #ffb545, #fff, #ffb545, #fff);
+
+  background-size: 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 10s linear infinite;
+  /* Glow */
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200%;
+  }
+  100% {
+    background-position: 200%;
+  }
+}

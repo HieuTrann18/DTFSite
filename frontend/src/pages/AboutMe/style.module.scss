@@ -1,0 +1,16 @@
+.aboutCard {
+  background-color: var(--color-bg-glass);
+  color: white;
+  border-radius: 12px;
+  padding: 20px;
+
+  .avatar {
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--color-border-chrome);
+    background: linear-gradient(135deg, #ffb545, #ff8c00, #ffb545);
+    border-radius: 13px;
+  }
+}

@@ -1,0 +1,63 @@
+:root {
+  --color-primary: #0f0f0f;
+  --color-secondary: #c0c0c0;
+  --color-tertiary: #2a2a2a;
+  --color-accent: #ffb545;
+  --color-chrome: #c0c0c0;
+  --color-chrome-light: #e8e8e8;
+  --color-chrome-dark: #a0a0a0;
+  --color-graphite: #1a1a1a;
+  --color-graphite-light: #2a2a2a;
+  --color-graphite-dark: #0f0f0f;
+  --color-bg-primary: #0f0f0f;
+  --color-bg-secondary: #1a1a1a;
+  --color-bg-dark: #000000;
+  --color-bg-light: #2a2a2a;
+  --color-bg-glass: rgba(42, 42, 42, 0.8);
+  --color-bg-gradient: linear-gradient(
+    135deg,
+    #0f0f0f 0%,
+    #2a2a2a 50%,
+    #ffb545 100%
+  );
+  --color-bg-gradient-chrome: linear-gradient(
+    135deg,
+    #1a1a1a 0%,
+    #c0c0c0 50%,
+    #ffb545 100%
+  );
+  --color-bg-liquid-metal: linear-gradient(
+    45deg,
+    #c0c0c0 0%,
+    #e8e8e8 25%,
+    #c0c0c0 50%,
+    #a0a0a0 75%,
+    #c0c0c0 100%
+  );
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #c0c0c0;
+  --color-text-light: #a3a3a3;
+  --color-text-inverse: #0f0f0f;
+  --color-text-chrome: #e8e8e8;
+  --color-text-accent: #ffb545;
+  --color-border-light: #404040;
+  --color-border-medium: #525252;
+  --color-border-dark: #737373;
+  --color-border-chrome: #c0c0c0;
+  --color-border-accent: #ffb545;
+
+  --font-primary: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  --font-mono: "PT Mono", "Fira Code", "Courier New", monospace;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+  --font-size-6xl: 3.75rem;
+  --font-size-7xl: 4.5rem;
+}
